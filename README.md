@@ -1,4 +1,4 @@
-# Hi, I’m Masud Rana 👋 | Full‑Stack Developer · Laravel · Vue.js · AI
+# Hi, I’m Masud Rana 👋 | Full‑Stack Developer · Laravel · Vue.js . react . Node . Flutter
 
 Entrepreneur & **Full‑Stack Software Developer** specializing in **Laravel, PHP, Vue.js, WordPress, and AI‑powered web applications**. I build fast, scalable, SEO‑friendly, and maintainable products for startups, agencies, and growing businesses.
 
