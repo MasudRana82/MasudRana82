@@ -6,7 +6,7 @@ Entrepreneur & **Full‑Stack Software Developer** specializing in **Laravel, PH
 
 ### 🔎 About Me
 
-* Full‑Stack Web Developer with **5+ years of professional experience**.
+* Full‑Stack Web Developer with **6+ years of professional experience**.
 * Founder of **Bitesoft Solution**, delivering Web Development, Brand Design, and SEO services worldwide.
 * Experienced in building **business websites, SaaS platforms, landing pages, dashboards, and AI‑integrated systems**.
 * I focus on clean code, performance optimization, SEO best practices, and long‑term scalability.
